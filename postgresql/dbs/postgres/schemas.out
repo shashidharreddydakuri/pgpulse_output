@@ -1,0 +1,4 @@
+nspoid	datoid	nspname	nspowner	nspacl
+99	5	pg_toast	10	\N
+11	5	pg_catalog	10	{postgres=UC/postgres,=U/postgres}
+2200	5	public	6171	{pg_database_owner=UC/pg_database_owner,=U/pg_database_owner}

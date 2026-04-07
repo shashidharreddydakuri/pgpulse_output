@@ -1,0 +1,177 @@
+2026-04-07T14:35:28+0530 INFO OpenSource DB pgpulse 1.8.0
+2026-04-07T14:35:29+0530 DEBUG Loading win_msinfo 
+2026-04-07T14:35:29+0530 DEBUG Loading win_systeminfo 
+2026-04-07T14:35:29+0530 DEBUG Loading win_hosts 
+2026-04-07T14:35:29+0530 DEBUG Loading win_odbc64_info 
+2026-04-07T14:35:29+0530 DEBUG Loading win_odbc32_info 
+2026-04-07T14:35:29+0530 DEBUG Loading win_disk_information 
+2026-04-07T14:35:29+0530 DEBUG Loading win_volumes 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_system_identity 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_distro_pgpulse 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_packages_info 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_postgresql_disk_layout 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_hardware_info 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_kernel_info 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_block_devices_layout 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_disk_configuration 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_system_status_vmstat 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_system_status_iostat 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_system_status_nfsiostat 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_system_status_top 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_system_status_ps 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_system_status_sar 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_system_info 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_devices_info 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_kernel_limits 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_network_interfaces 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_mpstat 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_cpu_governor 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_sestatus 
+2026-04-07T14:35:29+0530 DEBUG Loading linux_tuned 
+2026-04-07T14:35:29+0530 DEBUG Loading debug_sources 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_db_schemas 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_db_tables 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_db_partitioned_tables 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_db_indexes 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_db_types 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_db_procs 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_db_languages 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_db_operators 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_db_statistics 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_db_extensions 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pglogical_replication_set 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pglogical_tables 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pglogical_subscription_status 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_spock_lag_tracker 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_bin_dir 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_configuration_files 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_version 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_controldata 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_config 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_node 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_tablespaces 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_configuration 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_roles 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_databases 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_db_role_setting 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_running_locks 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_running_activity 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_archiver 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_bgwriter 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_stat_replication 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_stat_io 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_replication_slots 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_available_extensions 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_stat_wal 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_stat_recovery_prefetch 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_stat_subscription_stats 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_stat_database_conflicts 
+2026-04-07T14:35:29+0530 DEBUG Loading pg_stat_subscription 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_stat_progress_analyze 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_stat_progress_basebackup 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_stat_progress_copy 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_stat_progress_vacuum 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_stat_progress_cluster 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_stat_progress_vacuum 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_prepared_xacts 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_shmem_allocations 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_stat_checkpointer 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_stat_progress_create_index 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_pg_wait_events 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_spock_conflict_tracker 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_spock_depend 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_spock_local_node 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_spock_local_sync_status 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_stat_wal_receiver 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_spock_node 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_spock_node_interface 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_spock_replication_set 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_spock_replication_set_seq 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_spock_replication_set_table 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_spock_resolutions 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_spock_sequence_state 
+2026-04-07T14:35:29+0530 DEBUG Loading postgresql_spock_subscription 
+2026-04-07T14:35:29+0530 DEBUG Loading barman_diagnose 
+2026-04-07T14:35:29+0530 DEBUG Loading barman_executable 
+2026-04-07T14:35:29+0530 DEBUG Loading barman_modules_path 
+2026-04-07T14:35:29+0530 DEBUG Loading barman_check 
+2026-04-07T14:35:29+0530 INFO Running linux_system_identity
+2026-04-07T14:35:29+0530 INFO Running linux_distro_pgpulse
+2026-04-07T14:35:29+0530 INFO Running linux_packages_info
+2026-04-07T14:35:29+0530 INFO Running linux_hardware_info
+2026-04-07T14:35:29+0530 INFO Running linux_kernel_info
+2026-04-07T14:35:29+0530 INFO Running linux_block_devices_layout
+2026-04-07T14:35:29+0530 INFO Running linux_disk_configuration
+2026-04-07T14:35:29+0530 INFO Running linux_system_status_vmstat
+2026-04-07T14:35:38+0530 INFO Running linux_system_status_iostat
+2026-04-07T14:35:58+0530 INFO Running linux_system_status_nfsiostat
+2026-04-07T14:35:58+0530 INFO Running linux_system_status_top
+2026-04-07T14:36:05+0530 INFO Running linux_system_status_ps
+2026-04-07T14:36:05+0530 INFO Running linux_system_status_sar
+2026-04-07T14:36:06+0530 INFO Running linux_system_info
+2026-04-07T14:36:06+0530 INFO Running linux_devices_info
+2026-04-07T14:36:06+0530 INFO Running linux_kernel_limits
+2026-04-07T14:36:06+0530 INFO Running linux_network_interfaces
+2026-04-07T14:36:06+0530 INFO Running linux_mpstat
+2026-04-07T14:36:16+0530 INFO Running linux_cpu_governor
+2026-04-07T14:36:16+0530 INFO Running linux_sestatus
+2026-04-07T14:36:16+0530 INFO Running linux_tuned
+2026-04-07T14:36:16+0530 INFO Running debug_sources
+2026-04-07T14:36:16+0530 INFO Running postgresql_bin_dir
+2026-04-07T14:36:16+0530 INFO Running postgresql_pg_config
+2026-04-07T14:36:16+0530 INFO Configuring per-database pgpulses targets: postgres, eseva
+2026-04-07T14:36:16+0530 INFO Running linux_postgresql_disk_layout on database eseva
+2026-04-07T14:36:16+0530 INFO Running postgresql_configuration_files on database eseva
+2026-04-07T14:36:16+0530 INFO Running postgresql_pg_version on database eseva
+2026-04-07T14:36:16+0530 INFO Running postgresql_pg_controldata on database eseva
+2026-04-07T14:36:16+0530 INFO Running postgresql_node on database eseva
+2026-04-07T14:36:16+0530 INFO Running postgresql_tablespaces on database eseva
+2026-04-07T14:36:16+0530 INFO Running postgresql_configuration on database eseva
+2026-04-07T14:36:16+0530 INFO Running postgresql_roles on database eseva
+2026-04-07T14:36:16+0530 INFO Running postgresql_databases on database eseva
+2026-04-07T14:36:16+0530 INFO Running postgresql_db_role_setting on database eseva
+2026-04-07T14:36:16+0530 INFO Running postgresql_running_locks on database eseva
+2026-04-07T14:36:16+0530 INFO Running postgresql_running_activity on database eseva
+2026-04-07T14:36:16+0530 INFO Running postgresql_archiver on database eseva
+2026-04-07T14:36:16+0530 INFO Running postgresql_bgwriter on database eseva
+2026-04-07T14:36:16+0530 INFO Running postgresql_stat_replication on database eseva
+2026-04-07T14:36:16+0530 INFO Running postgresql_pg_stat_io on database eseva
+2026-04-07T14:36:16+0530 INFO Running postgresql_replication_slots on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_available_extensions on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_pg_stat_wal on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_pg_stat_recovery_prefetch on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_pg_stat_subscription_stats on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_pg_stat_database_conflicts on database eseva
+2026-04-07T14:36:17+0530 INFO Running pg_stat_subscription on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_pg_stat_progress_analyze on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_pg_stat_progress_basebackup on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_pg_stat_progress_copy on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_pg_stat_progress_vacuum on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_pg_stat_progress_cluster on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_pg_prepared_xacts on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_pg_shmem_allocations on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_pg_stat_checkpointer on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_pg_stat_progress_create_index on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_pg_wait_events on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_stat_wal_receiver on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_db_schemas on database eseva
+2026-04-07T14:36:17+0530 INFO Running postgresql_db_tables on database eseva
+2026-04-07T14:36:18+0530 INFO Running postgresql_db_partitioned_tables on database eseva
+2026-04-07T14:36:18+0530 INFO Running postgresql_db_indexes on database eseva
+2026-04-07T14:36:18+0530 INFO Running postgresql_db_types on database eseva
+2026-04-07T14:36:18+0530 INFO Running postgresql_db_procs on database eseva
+2026-04-07T14:36:18+0530 INFO Running postgresql_db_languages on database eseva
+2026-04-07T14:36:18+0530 INFO Running postgresql_db_operators on database eseva
+2026-04-07T14:36:18+0530 INFO Running postgresql_db_statistics on database eseva
+2026-04-07T14:36:23+0530 INFO Running postgresql_db_extensions on database eseva
+2026-04-07T14:36:23+0530 INFO Running postgresql_db_schemas on database postgres
+2026-04-07T14:36:23+0530 INFO Running postgresql_db_tables on database postgres
+2026-04-07T14:36:23+0530 INFO Running postgresql_db_partitioned_tables on database postgres
+2026-04-07T14:36:23+0530 INFO Running postgresql_db_indexes on database postgres
+2026-04-07T14:36:23+0530 INFO Running postgresql_db_types on database postgres
+2026-04-07T14:36:23+0530 INFO Running postgresql_db_procs on database postgres
+2026-04-07T14:36:23+0530 INFO Running postgresql_db_languages on database postgres
+2026-04-07T14:36:23+0530 INFO Running postgresql_db_operators on database postgres
+2026-04-07T14:36:23+0530 INFO Running postgresql_db_statistics on database postgres
+2026-04-07T14:36:24+0530 INFO Running postgresql_db_extensions on database postgres
+2026-04-07T14:36:24+0530 INFO Data collection complete

@@ -1,0 +1,7 @@
+
+------ Shared Memory Segments --------
+key        shmid      owner      perms      bytes      nattch     status      
+0xfa011cc7 622595     root       666        2398248    1                       
+0xfa011ccb 622596     root       666        2398248    1                       
+0x40000080 622599     postgres   600        56         703                     
+

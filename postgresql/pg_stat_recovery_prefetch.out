@@ -1,0 +1,2 @@
+stats_reset	prefetch	hit	skip_init	skip_new	skip_fpw	skip_rep	wal_distance	block_distance	io_depth
+2026-04-05 23:50:06.307441+05:30	0	0	0	0	0	0	0	0	0

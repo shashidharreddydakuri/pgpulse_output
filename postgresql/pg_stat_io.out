@@ -1,0 +1,36 @@
+backend_type	object	context	reads	read_time	writes	write_time	writebacks	writeback_time	extends	extend_time	op_bytes	hits	evictions	reuses	fsyncs	fsync_time	stats_reset
+client backend	relation	bulkread	544243163	0	31589	0	0	0	\N	\N	8192	23454290	3794733	540447804	\N	\N	2026-02-08 23:14:16.576227+05:30
+client backend	relation	bulkwrite	412976	0	183109121	0	0	0	262506557	0	8192	258937252	77389248	183997625	\N	\N	2026-02-08 23:14:16.576227+05:30
+client backend	relation	normal	7968473562	0	400064	0	0	0	2485598	0	8192	143817336685	7955640690	\N	0	0	2026-02-08 23:14:16.576227+05:30
+client backend	relation	vacuum	385675807	0	57356296	0	0	0	0	0	8192	6388793	22778	385650982	\N	\N	2026-02-08 23:14:16.576227+05:30
+client backend	temp relation	normal	0	0	0	0	\N	\N	0	0	8192	0	0	\N	\N	\N	2026-02-08 23:14:16.576227+05:30
+autovacuum launcher	relation	bulkread	0	0	0	0	0	0	\N	\N	8192	0	0	0	\N	\N	2026-02-08 23:14:16.576227+05:30
+autovacuum launcher	relation	normal	46	0	0	0	0	0	\N	\N	8192	133491	46	\N	0	0	2026-02-08 23:14:16.576227+05:30
+autovacuum worker	relation	bulkread	0	0	0	0	0	0	\N	\N	8192	0	0	0	\N	\N	2026-02-08 23:14:16.576227+05:30
+autovacuum worker	relation	normal	830994	0	1	0	0	0	54678	0	8192	505991785	876229	\N	0	0	2026-02-08 23:14:16.576227+05:30
+autovacuum worker	relation	vacuum	282260410	0	201147250	0	0	0	0	0	8192	255696833	593812	281658581	\N	\N	2026-02-08 23:14:16.576227+05:30
+background worker	relation	bulkread	784776068	0	74573	0	0	0	\N	\N	8192	59432299	10594547	774181161	\N	\N	2026-02-08 23:14:16.576227+05:30
+background worker	relation	bulkwrite	0	0	0	0	0	0	0	0	8192	0	0	0	\N	\N	2026-02-08 23:14:16.576227+05:30
+background worker	relation	normal	2296751325	0	1199918	0	0	0	0	0	8192	25216257671	2300714762	\N	0	0	2026-02-08 23:14:16.576227+05:30
+background worker	relation	vacuum	8625658	0	1117909	0	0	0	0	0	8192	13129	3040	8622618	\N	\N	2026-02-08 23:14:16.576227+05:30
+background worker	temp relation	normal	0	0	0	0	\N	\N	0	0	8192	0	0	\N	\N	\N	2026-02-08 23:14:16.576227+05:30
+walsender	relation	bulkread	0	0	0	0	0	0	\N	\N	8192	0	0	0	\N	\N	2026-02-08 23:14:16.576227+05:30
+walsender	relation	bulkwrite	0	0	0	0	0	0	0	0	8192	0	0	0	\N	\N	2026-02-08 23:14:16.576227+05:30
+walsender	relation	normal	5	0	0	0	0	0	0	0	8192	1705	0	\N	0	0	2026-02-08 23:14:16.576227+05:30
+walsender	relation	vacuum	0	0	0	0	0	0	0	0	8192	0	0	0	\N	\N	2026-02-08 23:14:16.576227+05:30
+walsender	temp relation	normal	0	0	0	0	\N	\N	0	0	8192	0	0	\N	\N	\N	2026-02-08 23:14:16.576227+05:30
+slotsync worker	relation	bulkread	0	0	0	0	0	0	\N	\N	8192	0	0	0	\N	\N	2026-02-08 23:14:16.576227+05:30
+slotsync worker	relation	bulkwrite	0	0	0	0	0	0	0	0	8192	0	0	0	\N	\N	2026-02-08 23:14:16.576227+05:30
+slotsync worker	relation	normal	0	0	0	0	0	0	0	0	8192	0	0	\N	0	0	2026-02-08 23:14:16.576227+05:30
+slotsync worker	relation	vacuum	0	0	0	0	0	0	0	0	8192	0	0	0	\N	\N	2026-02-08 23:14:16.576227+05:30
+slotsync worker	temp relation	normal	0	0	0	0	\N	\N	0	0	8192	0	0	\N	\N	\N	2026-02-08 23:14:16.576227+05:30
+standalone backend	relation	bulkread	0	0	0	0	0	0	\N	\N	8192	0	0	0	\N	\N	2026-02-08 23:14:16.576227+05:30
+standalone backend	relation	bulkwrite	0	0	0	0	0	0	0	0	8192	0	0	0	\N	\N	2026-02-08 23:14:16.576227+05:30
+standalone backend	relation	normal	0	0	0	0	0	0	0	0	8192	0	0	\N	0	0	2026-02-08 23:14:16.576227+05:30
+standalone backend	relation	vacuum	0	0	0	0	0	0	0	0	8192	0	0	0	\N	\N	2026-02-08 23:14:16.576227+05:30
+background writer	relation	normal	\N	\N	16134500	0	16134336	0	\N	\N	8192	\N	\N	\N	0	0	2026-02-08 23:14:16.576227+05:30
+checkpointer	relation	normal	\N	\N	459697704	0	459697920	0	\N	\N	8192	\N	\N	\N	1177886	0	2026-02-08 23:14:16.576227+05:30
+startup	relation	bulkread	0	0	0	0	0	0	\N	\N	8192	0	0	0	\N	\N	2026-02-08 23:14:16.576227+05:30
+startup	relation	bulkwrite	0	0	0	0	0	0	0	0	8192	0	0	0	\N	\N	2026-02-08 23:14:16.576227+05:30
+startup	relation	normal	6629	0	1045	0	0	0	158504303	0	8192	925653782	190055785	\N	0	0	2026-02-08 23:14:16.576227+05:30
+startup	relation	vacuum	0	0	0	0	0	0	0	0	8192	0	0	0	\N	\N	2026-02-08 23:14:16.576227+05:30

@@ -1,0 +1,2 @@
+pid	datid	datname	relid	command	type	bytes_processed	bytes_total	tuples_processed	tuples_excluded
+971793	206718	eseva	0	COPY TO	PIPE	211	0	0	0

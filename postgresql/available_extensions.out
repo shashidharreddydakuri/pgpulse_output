@@ -1,0 +1,101 @@
+name	version	default_version	superuser	relocatable	schema	requires	comment
+bloom	1.0	1.0	t	t	\N	\N	bloom access method - signature file based index
+pg_surgery	1.0	1.0	t	t	\N	\N	extension to perform surgery on a damaged relation
+postgres_fdw	1.0	1.1	t	t	\N	\N	foreign-data wrapper for remote PostgreSQL servers
+postgres_fdw	1.1	1.1	t	t	\N	\N	foreign-data wrapper for remote PostgreSQL servers
+dict_int	1.0	1.0	t	t	\N	\N	text search dictionary template for integers
+pageinspect	1.5	1.12	t	t	\N	\N	inspect the contents of database pages at a low level
+pageinspect	1.7	1.12	t	t	\N	\N	inspect the contents of database pages at a low level
+pageinspect	1.8	1.12	t	t	\N	\N	inspect the contents of database pages at a low level
+pageinspect	1.9	1.12	t	t	\N	\N	inspect the contents of database pages at a low level
+pageinspect	1.6	1.12	t	t	\N	\N	inspect the contents of database pages at a low level
+pageinspect	1.10	1.12	t	t	\N	\N	inspect the contents of database pages at a low level
+pageinspect	1.11	1.12	t	t	\N	\N	inspect the contents of database pages at a low level
+pageinspect	1.12	1.12	t	t	\N	\N	inspect the contents of database pages at a low level
+pgrowlocks	1.2	1.2	t	t	\N	\N	show row-level locking information
+pg_prewarm	1.1	1.2	t	t	\N	\N	prewarm relation data
+pg_prewarm	1.2	1.2	t	t	\N	\N	prewarm relation data
+cube	1.2	1.5	t	t	\N	\N	data type for multidimensional cubes
+cube	1.3	1.5	t	t	\N	\N	data type for multidimensional cubes
+cube	1.4	1.5	t	t	\N	\N	data type for multidimensional cubes
+cube	1.5	1.5	t	t	\N	\N	data type for multidimensional cubes
+fuzzystrmatch	1.1	1.2	t	t	\N	\N	determine similarities and distance between strings
+fuzzystrmatch	1.2	1.2	t	t	\N	\N	determine similarities and distance between strings
+earthdistance	1.1	1.2	t	t	\N	{cube}	calculate great-circle distances on the surface of the Earth
+earthdistance	1.2	1.2	t	t	\N	{cube}	calculate great-circle distances on the surface of the Earth
+pg_walinspect	1.0	1.1	t	t	\N	\N	functions to inspect contents of PostgreSQL Write-Ahead Log
+pg_walinspect	1.1	1.1	t	t	\N	\N	functions to inspect contents of PostgreSQL Write-Ahead Log
+lo	1.1	1.1	t	t	\N	\N	Large Object maintenance
+pg_buffercache	1.2	1.5	t	t	\N	\N	examine the shared buffer cache
+pg_buffercache	1.3	1.5	t	t	\N	\N	examine the shared buffer cache
+pg_buffercache	1.4	1.5	t	t	\N	\N	examine the shared buffer cache
+pg_buffercache	1.5	1.5	t	t	\N	\N	examine the shared buffer cache
+dict_xsyn	1.0	1.0	t	t	\N	\N	text search dictionary template for extended synonym processing
+isn	1.1	1.2	t	t	\N	\N	data types for international product numbering standards
+isn	1.2	1.2	t	t	\N	\N	data types for international product numbering standards
+citext	1.4	1.6	t	t	\N	\N	data type for case-insensitive character strings
+citext	1.5	1.6	t	t	\N	\N	data type for case-insensitive character strings
+citext	1.6	1.6	t	t	\N	\N	data type for case-insensitive character strings
+btree_gist	1.2	1.7	t	t	\N	\N	support for indexing common datatypes in GiST
+btree_gist	1.3	1.7	t	t	\N	\N	support for indexing common datatypes in GiST
+btree_gist	1.6	1.7	t	t	\N	\N	support for indexing common datatypes in GiST
+btree_gist	1.7	1.7	t	t	\N	\N	support for indexing common datatypes in GiST
+btree_gist	1.4	1.7	t	t	\N	\N	support for indexing common datatypes in GiST
+btree_gist	1.5	1.7	t	t	\N	\N	support for indexing common datatypes in GiST
+ltree	1.1	1.3	t	t	\N	\N	data type for hierarchical tree-like structures
+ltree	1.2	1.3	t	t	\N	\N	data type for hierarchical tree-like structures
+ltree	1.3	1.3	t	t	\N	\N	data type for hierarchical tree-like structures
+pg_freespacemap	1.1	1.2	t	t	\N	\N	examine the free space map (FSM)
+pg_freespacemap	1.2	1.2	t	t	\N	\N	examine the free space map (FSM)
+unaccent	1.1	1.1	t	t	\N	\N	text search dictionary that removes accents
+file_fdw	1.0	1.0	t	t	\N	\N	foreign-data wrapper for flat file access
+intagg	1.1	1.1	t	t	\N	\N	integer aggregator and enumerator (obsolete)
+pgcrypto	1.3	1.3	t	t	\N	\N	cryptographic functions
+pg_trgm	1.3	1.6	t	t	\N	\N	text similarity measurement and index searching based on trigrams
+pg_trgm	1.4	1.6	t	t	\N	\N	text similarity measurement and index searching based on trigrams
+pg_trgm	1.5	1.6	t	t	\N	\N	text similarity measurement and index searching based on trigrams
+pg_trgm	1.6	1.6	t	t	\N	\N	text similarity measurement and index searching based on trigrams
+seg	1.1	1.4	t	t	\N	\N	data type for representing line segments or floating-point intervals
+seg	1.3	1.4	t	t	\N	\N	data type for representing line segments or floating-point intervals
+seg	1.4	1.4	t	t	\N	\N	data type for representing line segments or floating-point intervals
+seg	1.2	1.4	t	t	\N	\N	data type for representing line segments or floating-point intervals
+refint	1.0	1.0	t	t	\N	\N	functions for implementing referential integrity (obsolete)
+dblink	1.2	1.2	t	t	\N	\N	connect to other PostgreSQL databases from within a database
+insert_username	1.0	1.0	t	t	\N	\N	functions for tracking who changed a table
+hstore	1.4	1.8	t	t	\N	\N	data type for storing sets of (key, value) pairs
+hstore	1.7	1.8	t	t	\N	\N	data type for storing sets of (key, value) pairs
+hstore	1.8	1.8	t	t	\N	\N	data type for storing sets of (key, value) pairs
+hstore	1.6	1.8	t	t	\N	\N	data type for storing sets of (key, value) pairs
+hstore	1.5	1.8	t	t	\N	\N	data type for storing sets of (key, value) pairs
+pg_stat_statements	1.4	1.11	t	t	\N	\N	track planning and execution statistics of all SQL statements executed
+pg_stat_statements	1.6	1.11	t	t	\N	\N	track planning and execution statistics of all SQL statements executed
+pg_stat_statements	1.7	1.11	t	t	\N	\N	track planning and execution statistics of all SQL statements executed
+pg_stat_statements	1.9	1.11	t	t	\N	\N	track planning and execution statistics of all SQL statements executed
+pg_stat_statements	1.10	1.11	t	t	\N	\N	track planning and execution statistics of all SQL statements executed
+pg_stat_statements	1.8	1.11	t	t	\N	\N	track planning and execution statistics of all SQL statements executed
+pg_stat_statements	1.5	1.11	t	t	\N	\N	track planning and execution statistics of all SQL statements executed
+pg_stat_statements	1.11	1.11	t	t	\N	\N	track planning and execution statistics of all SQL statements executed
+plpgsql	1.0	1.0	t	f	pg_catalog	\N	PL/pgSQL procedural language
+pg_visibility	1.1	1.2	t	t	\N	\N	examine the visibility map (VM) and page-level visibility info
+pg_visibility	1.2	1.2	t	t	\N	\N	examine the visibility map (VM) and page-level visibility info
+tcn	1.0	1.0	t	t	\N	\N	Triggered change notifications
+tsm_system_time	1.0	1.0	t	t	\N	\N	TABLESAMPLE method which accepts time in milliseconds as a limit
+intarray	1.2	1.5	t	t	\N	\N	functions, operators, and index support for 1-D arrays of integers
+intarray	1.4	1.5	t	t	\N	\N	functions, operators, and index support for 1-D arrays of integers
+intarray	1.5	1.5	t	t	\N	\N	functions, operators, and index support for 1-D arrays of integers
+intarray	1.3	1.5	t	t	\N	\N	functions, operators, and index support for 1-D arrays of integers
+tsm_system_rows	1.0	1.0	t	t	\N	\N	TABLESAMPLE method which accepts number of rows as a limit
+amcheck	1.0	1.4	t	t	\N	\N	functions for verifying relation integrity
+amcheck	1.3	1.4	t	t	\N	\N	functions for verifying relation integrity
+amcheck	1.4	1.4	t	t	\N	\N	functions for verifying relation integrity
+amcheck	1.2	1.4	t	t	\N	\N	functions for verifying relation integrity
+amcheck	1.1	1.4	t	t	\N	\N	functions for verifying relation integrity
+tablefunc	1.0	1.0	t	t	\N	\N	functions that manipulate whole tables, including crosstab
+autoinc	1.0	1.0	t	t	\N	\N	functions for autoincrementing fields
+btree_gin	1.0	1.3	t	t	\N	\N	support for indexing common datatypes in GIN
+btree_gin	1.1	1.3	t	t	\N	\N	support for indexing common datatypes in GIN
+btree_gin	1.2	1.3	t	t	\N	\N	support for indexing common datatypes in GIN
+btree_gin	1.3	1.3	t	t	\N	\N	support for indexing common datatypes in GIN
+moddatetime	1.0	1.0	t	t	\N	\N	functions for tracking last modification time
+pgstattuple	1.4	1.5	t	t	\N	\N	show tuple-level statistics
+pgstattuple	1.5	1.5	t	t	\N	\N	show tuple-level statistics

@@ -1,0 +1,6 @@
+setrole	setdatabase	setconfig
+84614	0	{search_path=cp}
+84615	0	{search_path=pg}
+84616	0	{search_path=dashboard}
+84617	0	{search_path=sms}
+90962	0	{search_path=twinsonline}

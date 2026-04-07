@@ -1,0 +1,9 @@
+nspoid	datoid	nspname	nspowner	nspacl
+99	206718	pg_toast	10	\N
+11	206718	pg_catalog	10	{postgres=UC/postgres,=U/postgres}
+2200	206718	public	6171	{pg_database_owner=UC/pg_database_owner,=U/pg_database_owner}
+222477	206718	dashboard	84616	{tsdboard=U/tsdboard,sacentral=U/tsdboard,demo=U/tsdboard,sms=U/tsdboard,twinsonline=U/tsdboard,app_user=U/tsdboard}
+212825	206718	cp	84614	{sacentral=U/sacentral,demo=U/sacentral,tsdboard=U/sacentral,sms=U/sacentral,twinsonline=U/sacentral,app_user=U/sacentral}
+212826	206718	pg	84615	{demo=U/demo,sacentral=U/demo,tsdboard=U/demo,sms=U/demo,twinsonline=U/demo,app_user=U/demo}
+239417	206718	sms	84617	{sms=UC/sms,sacentral=U/sms,demo=U/sms,tsdboard=U/sms,twinsonline=U/sms,app_user=U/sms}
+239418	206718	twinsonline	90962	{twinsonline=UC/twinsonline,sacentral=U/twinsonline,demo=U/twinsonline,tsdboard=U/twinsonline,sms=U/twinsonline,app_user=U/twinsonline}

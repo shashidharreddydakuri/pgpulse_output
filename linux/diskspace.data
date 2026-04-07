@@ -1,0 +1,9 @@
+Filesystem                         1K-blocks       Used Available Use% Mounted on
+tmpfs                                6580020       1660   6578360   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv  307373184   14420760 280238448   5% /
+tmpfs                               32900096       4264  32895832   1% /dev/shm
+tmpfs                                   5120          0      5120   0% /run/lock
+/dev/sda2                            1992552     200904   1670408  11% /boot
+/dev/mapper/vg_data-lv_data       3220168708 2364707764 855460944  74% /u01
+tmpfs                                6580016         12   6580004   1% /run/user/1000
+tmpfs                                6580016         12   6580004   1% /run/user/1003

@@ -1,0 +1,2 @@
+wal_records	wal_fpi	wal_bytes	wal_buffers_full	wal_write	wal_sync	wal_write_time	wal_sync_time	stats_reset
+9577204733	395623091	5415465562990	20692909	53186015	34893588	0	0	2026-02-08 23:14:16.576227+05:30

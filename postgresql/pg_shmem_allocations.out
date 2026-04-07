@@ -1,0 +1,66 @@
+name	off	size	current_user	allocated_size
+Buffer Descriptors	51710592	268435456	postgres	268435456
+Async Queue Control	35305554176	97784	postgres	97792
+Wal Sender Ctl	35305512192	1152	postgres	1152
+AutoVacuum Data	35305502976	5664	postgres	5760
+commit_timestamp	34176896	8553856	postgres	8553856
+multixact_member	51418496	267424	postgres	267520
+multixact_offset	51284736	133760	postgres	133760
+subtransaction	42730880	8553856	postgres	8553856
+notify	35305651968	133760	postgres	133760
+Shared Memory Stats	35305785728	279992	postgres	280064
+serializable	35158824192	267424	postgres	267520
+PROCLOCK hash	35083514368	17232	postgres	17280
+FinishedSerializableTransactions	35158824064	16	postgres	128
+XLOG Ctl	430336	16803400	postgres	16803456
+Shared MultiXact State	51686016	24492	postgres	24576
+Proc Header	35159091840	136	postgres	256
+Archiver Data	35305515776	8	postgres	128
+XLOG Recovery Ctl	17234304	104	postgres	128
+Backend Client Host Name Buffer	35164353792	195840	postgres	195840
+ReplicationSlot Ctl	35305508736	2800	postgres	2816
+KnownAssignedXids	35161843328	794040	postgres	794112
+Prepared Transaction Table	35170816512	16	postgres	128
+BTree Vacuum State	35305516672	36660	postgres	36736
+Checkpoint BufferIds	34746997376	83886080	postgres	83886080
+Wal Receiver Ctl	35305513344	2264	postgres	2304
+PREDICATELOCKTARGET hash	35101271552	9040	postgres	9088
+Backend Status Array	35162835968	1321920	postgres	1321984
+KnownAssignedXidsValid	35162637440	198510	postgres	198528
+Slot Sync Data	35305516544	24	postgres	128
+DSM Registry Data	430080	16	postgres	128
+WaitEventCustom hash by wait event information	35306065920	2896	postgres	2944
+Shared Buffer Lookup Table	34830883456	262992	postgres	263040
+CommitTs shared	42730752	32	postgres	128
+Backend Application Name Buffer	35164157952	195840	postgres	195840
+ProcSignal	35171015808	269288	postgres	269312
+Logical Replication Launcher Data	35305515904	528	postgres	640
+Buffer Blocks	320146048	34359742464	postgres	34359742464
+Buffer IO Condition Variables	34679888512	67108864	postgres	67108864
+Proc Array	35161831040	12252	postgres	12288
+PMSignalState	35170991232	24464	postgres	24576
+PREDICATELOCK hash	35112761728	17232	postgres	17280
+PredXactList	35145121024	88	postgres	128
+Fast Path Strong Relation Lock Data	35101267328	4100	postgres	4224
+Wal Summarizer Ctl	35305515648	48	postgres	128
+WaitEventCustomCounterData	35306065792	8	postgres	128
+pg_stat_statements hash	35306078848	2896	postgres	2944
+transaction	17234432	16942464	postgres	16942464
+RWConflictPool	35151494272	24	postgres	128
+TransamVariables	430208	72	postgres	128
+XLogPrefetchStats	17234176	72	postgres	128
+Buffer Strategy Status	35066035712	28	postgres	128
+SerialControlData	35159091712	16	postgres	128
+shmInvalBuffer	35170864384	126768	postgres	126848
+Sync Scan Locations List	35305553408	656	postgres	768
+pg_stat_statements	35306078720	64	postgres	128
+Control File	17233792	296	postgres	384
+ReplicationOriginState	35305511552	568	postgres	640
+SERIALIZABLEXID hash	35150251904	2896	postgres	2944
+Backend Activity Buffer	35164549632	6266880	postgres	6266880
+Background Worker Data	35170816640	47632	postgres	47744
+LOCK hash	35066035840	9040	postgres	9088
+WaitEventCustom hash by name	35306072320	2896	postgres	2944
+Checkpointer Data	35171285120	134217784	postgres	134217856
+<anonymous>	\N	333984384	postgres	333984384
+\N	35309272960	45744256	postgres	45744256

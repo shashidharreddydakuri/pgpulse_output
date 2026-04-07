@@ -1,0 +1,23 @@
+BINDIR = /usr/local/pgsql-17.7/bin
+DOCDIR = /usr/local/pgsql-17.7/share/doc
+HTMLDIR = /usr/local/pgsql-17.7/share/doc
+INCLUDEDIR = /usr/local/pgsql-17.7/include
+PKGINCLUDEDIR = /usr/local/pgsql-17.7/include
+INCLUDEDIR-SERVER = /usr/local/pgsql-17.7/include/server
+LIBDIR = /usr/local/pgsql-17.7/lib
+PKGLIBDIR = /usr/local/pgsql-17.7/lib
+LOCALEDIR = /usr/local/pgsql-17.7/share/locale
+MANDIR = /usr/local/pgsql-17.7/share/man
+SHAREDIR = /usr/local/pgsql-17.7/share
+SYSCONFDIR = /usr/local/pgsql-17.7/etc
+PGXS = /usr/local/pgsql-17.7/lib/pgxs/src/makefiles/pgxs.mk
+CONFIGURE =  '--prefix=/usr/local/pgsql-17.7/'
+CC = gcc
+CPPFLAGS = -D_GNU_SOURCE
+CFLAGS = -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wendif-labels -Wmissing-format-attribute -Wimplicit-fallthrough=3 -Wcast-function-type -Wshadow=compatible-local -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -O2
+CFLAGS_SL = -fPIC
+LDFLAGS = -Wl,--as-needed -Wl,-rpath,'/usr/local/pgsql-17.7/lib',--enable-new-dtags
+LDFLAGS_EX = 
+LDFLAGS_SL = 
+LIBS = -lpgcommon -lpgport -lz -lreadline -lm 
+VERSION = PostgreSQL 17.7

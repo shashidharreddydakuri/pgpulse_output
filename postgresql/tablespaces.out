@@ -1,0 +1,3 @@
+oid	spcname	spcowner	spcacl	spcoptions	spclocation	spcsize
+1663	pg_default	10	\N	\N	/u01/pgsql-17.7/data	1018583199050
+1664	pg_global	10	\N	\N	/u01/pgsql-17.7/data	2372160

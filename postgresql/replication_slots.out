@@ -1,0 +1,3 @@
+slot_name	plugin	slot_type	datoid	database	temporary	active	active_pid	xmin	catalog_xmin	restart_lsn	confirmed_flush_lsn	wal_status	safe_wal_size	two_phase	inactive_since	conflicting	invalidation_reason	failover	synced
+pg03	\N	physical	\N	\N	f	t	3563932	35439449	\N	6D5/5EDD42D0	\N	reserved	\N	f	\N	\N	\N	f	f
+pg02	\N	physical	\N	\N	f	t	3563474	38204791	\N	6D5/5EDD42D0	\N	reserved	\N	f	\N	\N	\N	f	f

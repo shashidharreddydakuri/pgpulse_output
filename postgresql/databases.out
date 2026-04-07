@@ -1,0 +1,5 @@
+Name	Owner	Frozen XID	XID Age	Xact Commit	Xact Rollback	Blocks Read	Blocks Hit	DB Size
+eseva	postgres	736	38204273	73223641	420405	1610160486	68260995848	949 GB
+postgres	postgres	731	38204278	5463461	30	124964	13136847	14 MB
+template0	postgres	731	38204278	0	0	0	0	7345 kB
+template1	postgres	731	38204278	0	0	0	0	7449 kB

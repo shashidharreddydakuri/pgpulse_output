@@ -1,0 +1,2 @@
+hostname	version	port	data_directory	txid_current	txid_current_snapshot	txid_snapshot_xmin	txid_snapshot_xmax	current_timestamp	wal_lsn	wal_insert_lsn	wal_flush_lsn	postmaster_start_time	conf_load_time	is_in_recovery	is_rds
+mseeva-db01	PostgreSQL 17.7 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0, 64-bit	5432	/u01/pgsql-17.7/data	38205009	38203367:38203367:	38203367	38203367	2026-04-07 14:35:28.73159+05:30	6D5/5EDCCBF8	6D5/5EDCCD68	6D5/5EDCCBF8	2026-04-05 23:50:07.081519+05:30	2026-04-06 18:46:54.909914+05:30	f	f

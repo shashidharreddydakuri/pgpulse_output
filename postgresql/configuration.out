@@ -1,0 +1,383 @@
+name	current_setting	source	setting	boot_val	reset_val	sourcefile	sourceline	pending_restart
+allow_alter_system	on	default	on	on	on	\N	\N	f
+allow_in_place_tablespaces	off	default	off	off	off	\N	\N	f
+allow_system_table_mods	off	default	off	off	off	\N	\N	f
+application_name	pgpulse	client	pgpulse		pgpulse	\N	\N	f
+archive_cleanup_command		default				\N	\N	f
+archive_command	cp %p /u01/archive/%f	configuration file	cp %p /u01/archive/%f		cp %p /u01/archive/%f	/u01/pgsql-17.7/data/postgresql.conf	5	f
+archive_library		default				\N	\N	f
+archive_mode	on	configuration file	on	off	on	/u01/pgsql-17.7/data/postgresql.conf	6	f
+archive_timeout	0	default	0	0	0	\N	\N	f
+array_nulls	on	default	on	on	on	\N	\N	f
+authentication_timeout	1min	default	60	60	60	\N	\N	f
+autovacuum	on	default	on	on	on	\N	\N	f
+autovacuum_analyze_scale_factor	0.005	configuration file	0.005	0.1	0.005	/u01/pgsql-17.7/data/postgresql.conf	7	f
+autovacuum_analyze_threshold	50	default	50	50	50	\N	\N	f
+autovacuum_freeze_max_age	1000000000	configuration file	1000000000	200000000	1000000000	/u01/pgsql-17.7/data/postgresql.conf	8	f
+autovacuum_max_workers	10	configuration file	10	3	10	/u01/pgsql-17.7/data/postgresql.conf	9	f
+autovacuum_multixact_freeze_max_age	400000000	default	400000000	400000000	400000000	\N	\N	f
+autovacuum_naptime	1min	default	60	60	60	\N	\N	f
+autovacuum_vacuum_cost_delay	2ms	default	2	2	2	\N	\N	f
+autovacuum_vacuum_cost_limit	2000	configuration file	2000	-1	2000	/u01/pgsql-17.7/data/postgresql.conf	10	f
+autovacuum_vacuum_insert_scale_factor	0.2	default	0.2	0.2	0.2	\N	\N	f
+autovacuum_vacuum_insert_threshold	1000	default	1000	1000	1000	\N	\N	f
+autovacuum_vacuum_scale_factor	0.01	configuration file	0.01	0.2	0.01	/u01/pgsql-17.7/data/postgresql.conf	11	f
+autovacuum_vacuum_threshold	50	default	50	50	50	\N	\N	f
+autovacuum_work_mem	-1	default	-1	-1	-1	\N	\N	f
+backend_flush_after	0	default	0	0	0	\N	\N	f
+backslash_quote	safe_encoding	default	safe_encoding	safe_encoding	safe_encoding	\N	\N	f
+backtrace_functions		default				\N	\N	f
+bgwriter_delay	200ms	configuration file	200	200	200	/u01/pgsql-17.7/data/postgresql.conf	12	f
+bgwriter_flush_after	512kB	default	64	64	64	\N	\N	f
+bgwriter_lru_maxpages	1000	configuration file	1000	100	1000	/u01/pgsql-17.7/data/postgresql.conf	13	f
+bgwriter_lru_multiplier	4	configuration file	4	2	4	/u01/pgsql-17.7/data/postgresql.conf	14	f
+block_size	8192	default	8192	8192	8192	\N	\N	f
+bonjour	off	default	off	off	off	\N	\N	f
+bonjour_name		default				\N	\N	f
+bytea_output	hex	default	hex	hex	hex	\N	\N	f
+check_function_bodies	on	default	on	on	on	\N	\N	f
+checkpoint_completion_target	0.9	configuration file	0.9	0.9	0.9	/u01/pgsql-17.7/data/postgresql.conf	15	f
+checkpoint_flush_after	256kB	default	32	32	32	\N	\N	f
+checkpoint_timeout	15min	configuration file	900	300	900	/u01/pgsql-17.7/data/postgresql.conf	16	f
+checkpoint_warning	30s	default	30	30	30	\N	\N	f
+client_connection_check_interval	0	default	0	0	0	\N	\N	f
+client_encoding	UTF8	default	UTF8	SQL_ASCII	UTF8	\N	\N	f
+client_min_messages	notice	default	notice	notice	notice	\N	\N	f
+cluster_name	postgres	command line	postgres		postgres	\N	\N	f
+commit_delay	0	default	0	0	0	\N	\N	f
+commit_siblings	5	default	5	5	5	\N	\N	f
+commit_timestamp_buffers	8MB	default	1024	0	1024	\N	\N	f
+compute_query_id	auto	default	auto	auto	auto	\N	\N	f
+config_file	/u01/pgsql-17.7/data/postgresql.conf	override	/u01/pgsql-17.7/data/postgresql.conf	\N	/u01/pgsql-17.7/data/postgresql.conf	\N	\N	f
+constraint_exclusion	partition	default	partition	partition	partition	\N	\N	f
+cpu_index_tuple_cost	0.005	default	0.005	0.005	0.005	\N	\N	f
+cpu_operator_cost	0.0025	default	0.0025	0.0025	0.0025	\N	\N	f
+cpu_tuple_cost	0.01	default	0.01	0.01	0.01	\N	\N	f
+createrole_self_grant		default				\N	\N	f
+cursor_tuple_fraction	0.1	default	0.1	0.1	0.1	\N	\N	f
+data_checksums	on	default	on	off	on	\N	\N	f
+data_directory	/u01/pgsql-17.7/data	override	/u01/pgsql-17.7/data	\N	/u01/pgsql-17.7/data	\N	\N	f
+data_directory_mode	0700	default	0700	448	448	\N	\N	f
+data_sync_retry	off	default	off	off	off	\N	\N	f
+DateStyle	ISO, MDY	configuration file	ISO, MDY	ISO, MDY	ISO, MDY	/u01/pgsql-17.7/data/postgresql.conf	18	f
+deadlock_timeout	1s	default	1000	1000	1000	\N	\N	f
+debug_assertions	off	default	off	off	off	\N	\N	f
+debug_discard_caches	0	default	0	0	0	\N	\N	f
+debug_io_direct		default				\N	\N	f
+debug_logical_replication_streaming	buffered	default	buffered	buffered	buffered	\N	\N	f
+debug_parallel_query	off	default	off	off	off	\N	\N	f
+debug_pretty_print	on	default	on	on	on	\N	\N	f
+debug_print_parse	off	default	off	off	off	\N	\N	f
+debug_print_plan	off	default	off	off	off	\N	\N	f
+debug_print_rewritten	off	default	off	off	off	\N	\N	f
+default_statistics_target	100	configuration file	100	100	100	/u01/pgsql-17.7/data/postgresql.conf	19	f
+default_table_access_method	heap	default	heap	heap	heap	\N	\N	f
+default_tablespace		default				\N	\N	f
+default_text_search_config	pg_catalog.english	configuration file	pg_catalog.english	pg_catalog.simple	pg_catalog.english	/u01/pgsql-17.7/data/postgresql.conf	20	f
+default_toast_compression	pglz	default	pglz	pglz	pglz	\N	\N	f
+default_transaction_deferrable	off	default	off	off	off	\N	\N	f
+default_transaction_isolation	read committed	default	read committed	read committed	read committed	\N	\N	f
+default_transaction_read_only	off	default	off	off	off	\N	\N	f
+dynamic_library_path	$libdir	default	$libdir	$libdir	$libdir	\N	\N	f
+dynamic_shared_memory_type	posix	configuration file	posix	posix	posix	/u01/pgsql-17.7/data/postgresql.conf	21	f
+effective_cache_size	96GB	configuration file	12582912	524288	12582912	/u01/pgsql-17.7/data/postgresql.conf	22	f
+effective_io_concurrency	200	configuration file	200	1	200	/u01/pgsql-17.7/data/postgresql.conf	23	f
+enable_async_append	on	default	on	on	on	\N	\N	f
+enable_bitmapscan	on	default	on	on	on	\N	\N	f
+enable_gathermerge	on	default	on	on	on	\N	\N	f
+enable_group_by_reordering	on	default	on	on	on	\N	\N	f
+enable_hashagg	on	default	on	on	on	\N	\N	f
+enable_hashjoin	on	default	on	on	on	\N	\N	f
+enable_incremental_sort	on	default	on	on	on	\N	\N	f
+enable_indexonlyscan	on	default	on	on	on	\N	\N	f
+enable_indexscan	on	default	on	on	on	\N	\N	f
+enable_material	on	default	on	on	on	\N	\N	f
+enable_memoize	on	default	on	on	on	\N	\N	f
+enable_mergejoin	on	default	on	on	on	\N	\N	f
+enable_nestloop	on	default	on	on	on	\N	\N	f
+enable_parallel_append	on	default	on	on	on	\N	\N	f
+enable_parallel_hash	on	default	on	on	on	\N	\N	f
+enable_partition_pruning	on	default	on	on	on	\N	\N	f
+enable_partitionwise_aggregate	off	default	off	off	off	\N	\N	f
+enable_partitionwise_join	off	default	off	off	off	\N	\N	f
+enable_presorted_aggregate	on	default	on	on	on	\N	\N	f
+enable_seqscan	on	default	on	on	on	\N	\N	f
+enable_sort	on	default	on	on	on	\N	\N	f
+enable_tidscan	on	default	on	on	on	\N	\N	f
+escape_string_warning	on	default	on	on	on	\N	\N	f
+event_source	PostgreSQL	default	PostgreSQL	PostgreSQL	PostgreSQL	\N	\N	f
+event_triggers	on	default	on	on	on	\N	\N	f
+exit_on_error	off	default	off	off	off	\N	\N	f
+external_pid_file		default		\N	\N	\N	\N	f
+extra_float_digits	1	default	1	1	1	\N	\N	f
+from_collapse_limit	8	default	8	8	8	\N	\N	f
+fsync	on	default	on	on	on	\N	\N	f
+full_page_writes	on	default	on	on	on	\N	\N	f
+geqo	on	default	on	on	on	\N	\N	f
+geqo_effort	5	default	5	5	5	\N	\N	f
+geqo_generations	0	default	0	0	0	\N	\N	f
+geqo_pool_size	0	default	0	0	0	\N	\N	f
+geqo_seed	0	default	0	0	0	\N	\N	f
+geqo_selection_bias	2	default	2	2	2	\N	\N	f
+geqo_threshold	12	default	12	12	12	\N	\N	f
+gin_fuzzy_search_limit	0	default	0	0	0	\N	\N	f
+gin_pending_list_limit	4MB	default	4096	4096	4096	\N	\N	f
+gss_accept_delegation	off	default	off	off	off	\N	\N	f
+hash_mem_multiplier	2	default	2	2	2	\N	\N	f
+hba_file	/u01/pgsql-17.7/data/pg_hba.conf	override	/u01/pgsql-17.7/data/pg_hba.conf	\N	/u01/pgsql-17.7/data/pg_hba.conf	\N	\N	f
+hot_standby	on	command line	on	on	on	\N	\N	f
+hot_standby_feedback	on	configuration file	on	off	on	/u01/pgsql-17.7/data/postgresql.conf	25	f
+huge_page_size	0	default	0	0	0	\N	\N	f
+huge_pages	try	configuration file	try	try	try	/u01/pgsql-17.7/data/postgresql.conf	26	f
+huge_pages_status	off	default	off	unknown	off	\N	\N	f
+icu_validation_level	warning	default	warning	warning	warning	\N	\N	f
+ident_file	/u01/pgsql-17.7/data/pg_ident.conf	override	/u01/pgsql-17.7/data/pg_ident.conf	\N	/u01/pgsql-17.7/data/pg_ident.conf	\N	\N	f
+idle_in_transaction_session_timeout	0	configuration file	0	0	0	/u01/pgsql-17.7/data/postgresql.conf	27	f
+idle_session_timeout	0	configuration file	0	0	0	/u01/pgsql-17.7/data/postgresql.conf	28	f
+ignore_checksum_failure	off	default	off	off	off	\N	\N	f
+ignore_invalid_pages	off	default	off	off	off	\N	\N	f
+ignore_system_indexes	off	default	off	off	off	\N	\N	f
+in_hot_standby	off	default	off	off	off	\N	\N	f
+integer_datetimes	on	default	on	on	on	\N	\N	f
+IntervalStyle	postgres	default	postgres	postgres	postgres	\N	\N	f
+io_combine_limit	128kB	default	16	16	16	\N	\N	f
+jit	on	default	on	on	on	\N	\N	f
+jit_above_cost	100000	default	100000	100000	100000	\N	\N	f
+jit_debugging_support	off	default	off	off	off	\N	\N	f
+jit_dump_bitcode	off	default	off	off	off	\N	\N	f
+jit_expressions	on	default	on	on	on	\N	\N	f
+jit_inline_above_cost	500000	default	500000	500000	500000	\N	\N	f
+jit_optimize_above_cost	500000	default	500000	500000	500000	\N	\N	f
+jit_profiling_support	off	default	off	off	off	\N	\N	f
+jit_provider	llvmjit	default	llvmjit	llvmjit	llvmjit	\N	\N	f
+jit_tuple_deforming	on	default	on	on	on	\N	\N	f
+join_collapse_limit	8	default	8	8	8	\N	\N	f
+krb_caseins_users	off	default	off	off	off	\N	\N	f
+krb_server_keyfile		default				\N	\N	f
+lc_messages	en_US.UTF-8	configuration file	en_US.UTF-8		en_US.UTF-8	/u01/pgsql-17.7/data/postgresql.conf	29	f
+lc_monetary	en_US.UTF-8	configuration file	en_US.UTF-8	C	en_US.UTF-8	/u01/pgsql-17.7/data/postgresql.conf	30	f
+lc_numeric	en_US.UTF-8	configuration file	en_US.UTF-8	C	en_US.UTF-8	/u01/pgsql-17.7/data/postgresql.conf	31	f
+lc_time	en_US.UTF-8	configuration file	en_US.UTF-8	C	en_US.UTF-8	/u01/pgsql-17.7/data/postgresql.conf	32	f
+listen_addresses	10.10.105.184	command line	10.10.105.184	localhost	10.10.105.184	\N	\N	f
+lo_compat_privileges	off	default	off	off	off	\N	\N	f
+local_preload_libraries		default				\N	\N	f
+lock_timeout	0	default	0	0	0	\N	\N	f
+log_autovacuum_min_duration	0	configuration file	0	600000	0	/u01/pgsql-17.7/data/postgresql.conf	34	f
+log_checkpoints	on	configuration file	on	on	on	/u01/pgsql-17.7/data/postgresql.conf	35	f
+log_connections	on	configuration file	on	off	on	/u01/pgsql-17.7/data/postgresql.conf	36	f
+log_destination	stderr	configuration file	stderr	stderr	stderr	/u01/pgsql-17.7/data/postgresql.conf	37	f
+log_directory	log	configuration file	log	log	log	/u01/pgsql-17.7/data/postgresql.conf	38	f
+log_disconnections	on	configuration file	on	off	on	/u01/pgsql-17.7/data/postgresql.conf	39	f
+log_duration	on	configuration file	on	off	on	/u01/pgsql-17.7/data/postgresql.conf	40	f
+log_error_verbosity	default	default	default	default	default	\N	\N	f
+log_executor_stats	off	default	off	off	off	\N	\N	f
+log_file_mode	0600	default	0600	384	384	\N	\N	f
+log_filename	postgresql-%Y-%m-%d_%H%M%S.log	configuration file	postgresql-%Y-%m-%d_%H%M%S.log	postgresql-%Y-%m-%d_%H%M%S.log	postgresql-%Y-%m-%d_%H%M%S.log	/u01/pgsql-17.7/data/postgresql.conf	41	f
+log_hostname	off	default	off	off	off	\N	\N	f
+log_line_prefix	%m[%p]:u=[%u]db=[%d]app=[%a]c=[%h]s=[%c:%l] tx=[%v:%x]	configuration file	%m[%p]:u=[%u]db=[%d]app=[%a]c=[%h]s=[%c:%l] tx=[%v:%x]	%m [%p] 	%m[%p]:u=[%u]db=[%d]app=[%a]c=[%h]s=[%c:%l] tx=[%v:%x]	/u01/pgsql-17.7/data/postgresql.conf	42	f
+log_lock_waits	on	configuration file	on	off	on	/u01/pgsql-17.7/data/postgresql.conf	43	f
+log_min_duration_sample	0	configuration file	0	-1	0	/u01/pgsql-17.7/data/postgresql.conf	44	f
+log_min_duration_statement	500ms	configuration file	500	-1	500	/u01/pgsql-17.7/data/postgresql.conf	45	f
+log_min_error_statement	error	configuration file	error	error	error	/u01/pgsql-17.7/data/postgresql.conf	46	f
+log_min_messages	warning	configuration file	warning	warning	warning	/u01/pgsql-17.7/data/postgresql.conf	47	f
+log_parameter_max_length	-1	default	-1	-1	-1	\N	\N	f
+log_parameter_max_length_on_error	0	default	0	0	0	\N	\N	f
+log_parser_stats	off	default	off	off	off	\N	\N	f
+log_planner_stats	off	default	off	off	off	\N	\N	f
+log_recovery_conflict_waits	off	default	off	off	off	\N	\N	f
+log_replication_commands	off	default	off	off	off	\N	\N	f
+log_rotation_age	1d	configuration file	1440	1440	1440	/u01/pgsql-17.7/data/postgresql.conf	48	f
+log_rotation_size	1GB	configuration file	1048576	10240	1048576	/u01/pgsql-17.7/data/postgresql.conf	49	f
+log_startup_progress_interval	10s	default	10000	10000	10000	\N	\N	f
+log_statement	all	configuration file	all	none	all	/u01/pgsql-17.7/data/postgresql.conf	50	f
+log_statement_sample_rate	1	default	1	1	1	\N	\N	f
+log_statement_stats	off	default	off	off	off	\N	\N	f
+log_temp_files	30MB	configuration file	30720	-1	30720	/u01/pgsql-17.7/data/postgresql.conf	51	f
+log_timezone	Asia/Kolkata	configuration file	Asia/Kolkata	GMT	Asia/Kolkata	/u01/pgsql-17.7/data/postgresql.conf	52	f
+log_transaction_sample_rate	0	default	0	0	0	\N	\N	f
+log_truncate_on_rotation	off	default	off	off	off	\N	\N	f
+logging_collector	on	configuration file	on	off	on	/u01/pgsql-17.7/data/postgresql.conf	53	f
+logical_decoding_work_mem	64MB	default	65536	65536	65536	\N	\N	f
+maintenance_io_concurrency	10	default	10	10	10	\N	\N	f
+maintenance_work_mem	2GB	configuration file	2097152	65536	2097152	/u01/pgsql-17.7/data/postgresql.conf	54	f
+max_connections	3000	command line	3000	100	3000	\N	\N	f
+max_files_per_process	1000	default	1000	1000	1000	\N	\N	f
+max_function_args	100	default	100	100	100	\N	\N	f
+max_identifier_length	63	default	63	63	63	\N	\N	f
+max_index_keys	32	default	32	32	32	\N	\N	f
+max_locks_per_transaction	64	command line	64	64	64	\N	\N	f
+max_logical_replication_workers	4	default	4	4	4	\N	\N	f
+max_notify_queue_pages	1048576	default	1048576	1048576	1048576	\N	\N	f
+max_parallel_apply_workers_per_subscription	2	default	2	2	2	\N	\N	f
+max_parallel_maintenance_workers	4	configuration file	4	2	4	/u01/pgsql-17.7/data/postgresql.conf	57	f
+max_parallel_workers	32	configuration file	32	8	32	/u01/pgsql-17.7/data/postgresql.conf	58	f
+max_parallel_workers_per_gather	4	configuration file	4	2	4	/u01/pgsql-17.7/data/postgresql.conf	59	f
+max_pred_locks_per_page	2	default	2	2	2	\N	\N	f
+max_pred_locks_per_relation	-2	default	-2	-2	-2	\N	\N	f
+max_pred_locks_per_transaction	64	default	64	64	64	\N	\N	f
+max_prepared_transactions	0	command line	0	0	0	\N	\N	f
+max_replication_slots	10	command line	10	10	10	\N	\N	f
+max_slot_wal_keep_size	-1	default	-1	-1	-1	\N	\N	f
+max_stack_depth	2MB	default	2048	100	2048	\N	\N	f
+max_standby_archive_delay	30s	default	30000	30000	30000	\N	\N	f
+max_standby_streaming_delay	30s	default	30000	30000	30000	\N	\N	f
+max_sync_workers_per_subscription	2	default	2	2	2	\N	\N	f
+max_wal_senders	10	command line	10	10	10	\N	\N	f
+max_wal_size	4GB	configuration file	4096	1024	4096	/u01/pgsql-17.7/data/postgresql.conf	63	f
+max_worker_processes	32	command line	32	8	32	\N	\N	f
+min_dynamic_shared_memory	0	default	0	0	0	\N	\N	f
+min_parallel_index_scan_size	512kB	default	64	64	64	\N	\N	f
+min_parallel_table_scan_size	8MB	default	1024	1024	1024	\N	\N	f
+min_wal_size	1GB	configuration file	1024	80	1024	/u01/pgsql-17.7/data/postgresql.conf	65	f
+multixact_member_buffers	256kB	default	32	32	32	\N	\N	f
+multixact_offset_buffers	128kB	default	16	16	16	\N	\N	f
+notify_buffers	128kB	default	16	16	16	\N	\N	f
+parallel_leader_participation	on	default	on	on	on	\N	\N	f
+parallel_setup_cost	1000	configuration file	1000	1000	1000	/u01/pgsql-17.7/data/postgresql.conf	66	f
+parallel_tuple_cost	0.1	configuration file	0.1	0.1	0.1	/u01/pgsql-17.7/data/postgresql.conf	67	f
+password_encryption	scram-sha-256	configuration file	scram-sha-256	scram-sha-256	scram-sha-256	/u01/pgsql-17.7/data/postgresql.conf	68	f
+pg_stat_statements.max	5000	default	5000	5000	5000	\N	\N	f
+pg_stat_statements.save	on	default	on	on	on	\N	\N	f
+pg_stat_statements.track	top	default	top	top	top	\N	\N	f
+pg_stat_statements.track_planning	off	default	off	off	off	\N	\N	f
+pg_stat_statements.track_utility	on	default	on	on	on	\N	\N	f
+plan_cache_mode	auto	default	auto	auto	auto	\N	\N	f
+port	5432	command line	5432	5432	5432	\N	\N	f
+post_auth_delay	0	default	0	0	0	\N	\N	f
+pre_auth_delay	0	default	0	0	0	\N	\N	f
+primary_conninfo		default				\N	\N	f
+primary_slot_name		default				\N	\N	f
+quote_all_identifiers	off	default	off	off	off	\N	\N	f
+random_page_cost	1.1	configuration file	1.1	4	1.1	/u01/pgsql-17.7/data/postgresql.conf	70	f
+recovery_end_command		default				\N	\N	f
+recovery_init_sync_method	fsync	default	fsync	fsync	fsync	\N	\N	f
+recovery_min_apply_delay	0	default	0	0	0	\N	\N	f
+recovery_prefetch	try	default	try	try	try	\N	\N	f
+recovery_target		configuration file				/u01/pgsql-17.7/data/postgresql.conf	93	f
+recovery_target_action	pause	default	pause	pause	pause	\N	\N	f
+recovery_target_inclusive	on	default	on	on	on	\N	\N	f
+recovery_target_lsn		configuration file				/u01/pgsql-17.7/data/postgresql.conf	94	f
+recovery_target_name		configuration file				/u01/pgsql-17.7/data/postgresql.conf	95	f
+recovery_target_time		configuration file				/u01/pgsql-17.7/data/postgresql.conf	96	f
+recovery_target_timeline	latest	configuration file	latest	latest	latest	/u01/pgsql-17.7/data/postgresql.conf	97	f
+recovery_target_xid		configuration file				/u01/pgsql-17.7/data/postgresql.conf	98	f
+recursive_worktable_factor	10	default	10	10	10	\N	\N	f
+remove_temp_files_after_crash	on	default	on	on	on	\N	\N	f
+reserved_connections	0	default	0	0	0	\N	\N	f
+restart_after_crash	on	default	on	on	on	\N	\N	f
+restore_command		default				\N	\N	f
+restrict_nonsystem_relation_kind		default				\N	\N	f
+row_security	on	default	on	on	on	\N	\N	f
+scram_iterations	4096	default	4096	4096	4096	\N	\N	f
+search_path		client		"""$user"", public"		\N	\N	f
+segment_size	1GB	default	131072	131072	131072	\N	\N	f
+send_abort_for_crash	off	default	off	off	off	\N	\N	f
+send_abort_for_kill	off	default	off	off	off	\N	\N	f
+seq_page_cost	1	configuration file	1	1	1	/u01/pgsql-17.7/data/postgresql.conf	71	f
+serializable_buffers	256kB	default	32	32	32	\N	\N	f
+server_encoding	UTF8	default	UTF8	SQL_ASCII	UTF8	\N	\N	f
+server_version	17.7	default	17.7	17.7	17.7	\N	\N	f
+server_version_num	170007	default	170007	170007	170007	\N	\N	f
+session_preload_libraries		default				\N	\N	f
+session_replication_role	origin	default	origin	origin	origin	\N	\N	f
+shared_buffers	32GB	configuration file	4194304	16384	4194304	/u01/pgsql-17.7/data/postgresql.conf	72	f
+shared_memory_size	33718MB	default	33718	0	33718	\N	\N	f
+shared_memory_size_in_huge_pages	16859	default	16859	-1	16859	\N	\N	f
+shared_memory_type	mmap	default	mmap	mmap	mmap	\N	\N	f
+shared_preload_libraries	pg_stat_statements,pgcrypto	configuration file	pg_stat_statements,pgcrypto		pg_stat_statements,pgcrypto	/u01/pgsql-17.7/data/postgresql.conf	73	f
+ssl	off	default	off	off	off	\N	\N	f
+ssl_ca_file		default				\N	\N	f
+ssl_cert_file	server.crt	default	server.crt	server.crt	server.crt	\N	\N	f
+ssl_ciphers	none	default	none	none	none	\N	\N	f
+ssl_crl_dir		default				\N	\N	f
+ssl_crl_file		default				\N	\N	f
+ssl_dh_params_file		default				\N	\N	f
+ssl_ecdh_curve	none	default	none	none	none	\N	\N	f
+ssl_key_file	server.key	default	server.key	server.key	server.key	\N	\N	f
+ssl_library		default				\N	\N	f
+ssl_max_protocol_version		default				\N	\N	f
+ssl_min_protocol_version	TLSv1.2	default	TLSv1.2	TLSv1.2	TLSv1.2	\N	\N	f
+ssl_passphrase_command		default				\N	\N	f
+ssl_passphrase_command_supports_reload	off	default	off	off	off	\N	\N	f
+ssl_prefer_server_ciphers	on	default	on	on	on	\N	\N	f
+standard_conforming_strings	on	default	on	on	on	\N	\N	f
+statement_timeout	0	default	0	0	0	\N	\N	f
+stats_fetch_consistency	cache	default	cache	cache	cache	\N	\N	f
+subtransaction_buffers	8MB	default	1024	0	1024	\N	\N	f
+summarize_wal	off	default	off	off	off	\N	\N	f
+superuser_reserved_connections	10	configuration file	10	3	10	/u01/pgsql-17.7/data/postgresql.conf	74	f
+sync_replication_slots	off	default	off	off	off	\N	\N	f
+synchronize_seqscans	on	default	on	on	on	\N	\N	f
+synchronized_standby_slots		default				\N	\N	f
+synchronous_commit	on	configuration file	on	on	on	/u01/pgsql-17.7/data/postgresql.auto.conf	3	f
+synchronous_standby_names	ANY 1 (pg01, pg02)	configuration file	ANY 1 (pg01, pg02)		ANY 1 (pg01, pg02)	/u01/pgsql-17.7/data/postgresql.conf	76	f
+syslog_facility	local0	default	local0	local0	local0	\N	\N	f
+syslog_ident	postgres	default	postgres	postgres	postgres	\N	\N	f
+syslog_sequence_numbers	on	default	on	on	on	\N	\N	f
+syslog_split_messages	on	default	on	on	on	\N	\N	f
+tcp_keepalives_count	9	default	9	0	0	\N	\N	f
+tcp_keepalives_idle	7200	default	7200	0	0	\N	\N	f
+tcp_keepalives_interval	75	default	75	0	0	\N	\N	f
+tcp_user_timeout	0	default	0	0	0	\N	\N	f
+temp_buffers	8MB	configuration file	1024	1024	1024	/u01/pgsql-17.7/data/postgresql.conf	77	f
+temp_file_limit	30GB	configuration file	31457280	-1	31457280	/u01/pgsql-17.7/data/postgresql.conf	78	f
+temp_tablespaces		default				\N	\N	f
+TimeZone	Asia/Kolkata	configuration file	Asia/Kolkata	GMT	Asia/Kolkata	/u01/pgsql-17.7/data/postgresql.conf	79	f
+timezone_abbreviations	Default	default	Default	\N	Default	\N	\N	f
+trace_connection_negotiation	off	default	off	off	off	\N	\N	f
+trace_notify	off	default	off	off	off	\N	\N	f
+trace_sort	off	default	off	off	off	\N	\N	f
+track_activities	on	default	on	on	on	\N	\N	f
+track_activity_query_size	2kB	configuration file	2048	1024	2048	/u01/pgsql-17.7/data/postgresql.conf	80	f
+track_commit_timestamp	off	command line	off	off	off	\N	\N	f
+track_counts	on	default	on	on	on	\N	\N	f
+track_functions	all	configuration file	all	none	all	/u01/pgsql-17.7/data/postgresql.conf	82	f
+track_io_timing	off	default	off	off	off	\N	\N	f
+track_wal_io_timing	off	default	off	off	off	\N	\N	f
+transaction_buffers	8MB	default	1024	0	1024	\N	\N	f
+transaction_deferrable	off	override	off	off	off	\N	\N	f
+transaction_isolation	repeatable read	session	repeatable read	read committed	read committed	\N	\N	f
+transaction_read_only	on	session	on	off	off	\N	\N	f
+transaction_timeout	0	default	0	0	0	\N	\N	f
+transform_null_equals	off	default	off	off	off	\N	\N	f
+unix_socket_directories	/var/lib/postgresql	configuration file	/var/lib/postgresql	/tmp	/var/lib/postgresql	/u01/pgsql-17.7/data/postgresql.conf	83	f
+unix_socket_group		default				\N	\N	f
+unix_socket_permissions	0777	default	0777	511	511	\N	\N	f
+update_process_title	on	default	on	on	on	\N	\N	f
+vacuum_buffer_usage_limit	2MB	default	2048	2048	2048	\N	\N	f
+vacuum_cost_delay	0	default	0	0	0	\N	\N	f
+vacuum_cost_limit	200	default	200	200	200	\N	\N	f
+vacuum_cost_page_dirty	20	default	20	20	20	\N	\N	f
+vacuum_cost_page_hit	1	default	1	1	1	\N	\N	f
+vacuum_cost_page_miss	2	default	2	2	2	\N	\N	f
+vacuum_failsafe_age	1600000000	default	1600000000	1600000000	1600000000	\N	\N	f
+vacuum_freeze_min_age	50000000	default	50000000	50000000	50000000	\N	\N	f
+vacuum_freeze_table_age	150000000	default	150000000	150000000	150000000	\N	\N	f
+vacuum_multixact_failsafe_age	1600000000	default	1600000000	1600000000	1600000000	\N	\N	f
+vacuum_multixact_freeze_min_age	5000000	default	5000000	5000000	5000000	\N	\N	f
+vacuum_multixact_freeze_table_age	150000000	default	150000000	150000000	150000000	\N	\N	f
+wal_block_size	8192	default	8192	8192	8192	\N	\N	f
+wal_buffers	16MB	configuration file	2048	-1	2048	/u01/pgsql-17.7/data/postgresql.conf	84	f
+wal_compression	off	default	off	off	off	\N	\N	f
+wal_consistency_checking		default				\N	\N	f
+wal_decode_buffer_size	512kB	default	524288	524288	524288	\N	\N	f
+wal_init_zero	on	default	on	on	on	\N	\N	f
+wal_keep_size	2GB	configuration file	2048	0	2048	/u01/pgsql-17.7/data/postgresql.conf	85	f
+wal_level	replica	command line	replica	replica	replica	\N	\N	f
+wal_log_hints	on	command line	on	off	on	\N	\N	f
+wal_receiver_create_temp_slot	off	default	off	off	off	\N	\N	f
+wal_receiver_status_interval	10s	default	10	10	10	\N	\N	f
+wal_receiver_timeout	1min	default	60000	60000	60000	\N	\N	f
+wal_recycle	on	default	on	on	on	\N	\N	f
+wal_retrieve_retry_interval	5s	default	5000	5000	5000	\N	\N	f
+wal_segment_size	16MB	default	16777216	16777216	16777216	\N	\N	f
+wal_sender_timeout	1min	default	60000	60000	60000	\N	\N	f
+wal_skip_threshold	2MB	default	2048	2048	2048	\N	\N	f
+wal_summary_keep_time	10d	default	14400	14400	14400	\N	\N	f
+wal_sync_method	fdatasync	default	fdatasync	fdatasync	fdatasync	\N	\N	f
+wal_writer_delay	200ms	default	200	200	200	\N	\N	f
+wal_writer_flush_after	1MB	default	128	128	128	\N	\N	f
+work_mem	11066kB	configuration file	11066	4096	11066	/u01/pgsql-17.7/data/postgresql.conf	88	f
+xmlbinary	base64	default	base64	base64	base64	\N	\N	f
+xmloption	content	default	content	content	content	\N	\N	f
+zero_damaged_pages	off	default	off	off	off	\N	\N	f

@@ -1,0 +1,5 @@
+lanoid	lanname	lanowner	lanispl	lanpltrusted	lanacl
+12	internal	10	f	f	\N
+13	c	10	f	f	\N
+14	sql	10	f	t	\N
+13619	plpgsql	10	t	t	\N

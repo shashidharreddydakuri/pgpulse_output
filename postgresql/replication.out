@@ -1,0 +1,3 @@
+pid	usesysid	usename	application_name	client_addr	client_hostname	client_port	backend_start	backend_xmin	state	sent_lsn	write_lsn	flush_lsn	replay_lsn	write_lag	flush_lag	replay_lag	sync_priority	sync_state	reply_time
+3563932	16384	replicator	pg03	10.10.105.186	\N	37116	2026-04-05 23:51:29.408475+05:30	\N	streaming	6D5/5EDD3FF0	6D5/5EDD3FF0	6D5/5EDD3FF0	6D5/5DF737F8	00:00:00.000456	00:00:00.00105	00:01:30.004513	0	async	2026-04-07 14:36:16.964266+05:30
+3563474	16384	replicator	pg02	10.10.105.185	\N	39778	2026-04-05 23:50:07.220394+05:30	\N	streaming	6D5/5EDD3FF0	6D5/5EDD3FF0	6D5/5EDD3FF0	6D5/5EDD3FF0	00:00:00.000718	00:00:00.001523	00:00:00.002575	1	quorum	2026-04-07 14:36:16.972935+05:30
